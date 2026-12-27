@@ -80,6 +80,45 @@
     .research-box h3 { font-family: 'Playfair Display',serif; font-size: 27px; margin-bottom: 10px; }
     .research-box p { color: #cbd5e1; font-size: 14px; max-width: 700px; }
     .research-box .btn { white-space: nowrap; }
+    .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-top: 3px solid var(--gold);
+  padding: 27px;
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  transition: .3s;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(16,36,59,.08);
+}
+.project-type {
+  color: #a7833e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+.project-card h3 {
+  color: var(--navy);
+  font-size: 21px;
+  margin: 12px 0 9px;
+}
+.project-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+.project-actions {
+  margin-top: auto;
+}
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
     .contact-item { padding: 20px; background: white; border: 1px solid #e5eaf0; }
     .contact-item small { color: var(--gold); font-weight: 700; letter-spacing: 1px; }
@@ -256,6 +295,7 @@ a[href^="/dots/"],
         <li><a href="#expertise">Expertise</a></li>
         <li><a href="#capabilities">Research Skills</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -358,7 +398,37 @@ a[href^="/dots/"],
       </div>
     </div>
   </section>
+<section class="alt" id="projects">
+  <div class="container">
+    <div class="section-label">Selected Work</div>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-intro">
+      Selected digital projects demonstrating the application
+      of technology to practical problems.
+    </p>
 
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-type">Digital Healthcare</div>
+        <h3>MediSathi</h3>
+        <p>
+          A digital healthcare web project.
+          Visit the live application to explore
+          the project and its user experience.
+        </p>
+
+        <div class="project-actions">
+          <a class="btn btn-gold"
+             href="https://medi-sathi.vercel.app/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit Live Project ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
   <section id="research">
     <div class="container">
       <div class="section-label">Academic Contributions</div>
@@ -387,7 +457,7 @@ a[href^="/dots/"],
 
   <footer>
     <p>© 2026 Md. Sharfuddin. All Rights Reserved.</p>
-    <div class="footer-links"><a href="#home">Home</a><a href="#expertise">Expertise</a><a href="#research">Research</a><a href="#contact">Contact</a></div>
+    <div class="footer-links"><a href="#home">Home</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#contact">Contact</a></div>
     <div class="english"><strong>English Proficiency:</strong> CEFR Level B2</div>
   </footer>
 
